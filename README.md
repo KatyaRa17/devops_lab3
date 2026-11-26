@@ -1,2 +1,3 @@
 # devops_lab3
-Hello, Local World
+Hello, Local and Remote World!
+
